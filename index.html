@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ClassAhead | KartaSoft</title>
+<meta name="description" content="ClassAhead: class locations along a gas transmission line in North Texas, computed from public records for this line.">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="map-page">
+<header class="topbar">
+  <button id="panel-toggle" class="topbar-btn" type="button" aria-controls="panel" aria-expanded="true" title="Show or hide the panel">
+    <span class="burger" aria-hidden="true"></span><span class="sr-only">Panel</span>
+  </button>
+  <a class="brand" href="index.html">ClassAhead</a>
+  <span class="by">by KartaSoft</span>
+  <button id="demo" class="demo-btn" type="button">Demo</button>
+</header>
+
+<div class="layout">
+  <aside id="panel" aria-label="Map controls">
+    <section class="panel-sec" aria-labelledby="h-class">
+      <h2 id="h-class">1 Class location</h2>
+      <div class="year-row">
+        <button id="play" class="btn" type="button" aria-pressed="false">Play</button>
+        <input id="year" type="range" min="2006" max="2026" step="1" value="2026" aria-label="Year">
+        <output id="year-out" for="year">2026</output>
+      </div>
+      <div id="summary" class="summary" aria-live="polite"></div>
+      <div class="layer-list" id="list-class"></div>
+    </section>
+
+    <section class="panel-sec" aria-labelledby="h-params">
+      <h2 id="h-params">2 Adjustable parameters</h2>
+      <div id="settings"></div>
+    </section>
+
+    <section class="panel-sec" aria-labelledby="h-future">
+      <h2 id="h-future">3 Future change</h2>
+      <div class="layer-list" id="list-future"></div>
+    </section>
+
+    <section class="panel-sec" aria-labelledby="h-impact">
+      <h2 id="h-impact">4 Impact</h2>
+      <div class="layer-list" id="list-impact"></div>
+    </section>
+
+    <section class="panel-sec" aria-labelledby="h-map">
+      <h2 id="h-map">Map</h2>
+      <div class="layer-list" id="list-map"></div>
+      <h3 class="sub" id="h-base">Basemap</h3>
+      <fieldset class="radios" id="basemap" aria-labelledby="h-base"></fieldset>
+      <h3 class="sub" id="h-places">Places</h3>
+      <div class="bookmarks" id="bookmarks" aria-labelledby="h-places"></div>
+      <h3 class="sub" id="h-jump">Go to milepost</h3>
+      <form id="jump" class="jump" autocomplete="off" aria-labelledby="h-jump">
+        <input id="jump-mp" type="number" inputmode="decimal" min="0" max="70.64" step="0.01" placeholder="0 to 70.64" aria-label="Milepost">
+        <button class="btn" type="submit">Go</button>
+      </form>
+    </section>
+    <div id="panel-end" aria-hidden="true"></div>
+  </aside>
+
+  <main id="map-wrap">
+    <div id="map" role="region" aria-label="Map"></div>
+    <div id="record" class="record" role="dialog" aria-label="Record" hidden></div>
+    <div id="loading" class="loading" hidden><span class="spinner" aria-hidden="true"></span><span id="loading-text">Loading</span></div>
+    <div id="tooltip" class="tooltip" hidden></div>
+    <div id="seqcard" class="seqcard" role="dialog" aria-label="Demo" hidden>
+      <p id="seq-text"></p>
+      <div class="seqnav">
+        <span class="step"></span>
+        <button class="btn" type="button" data-seq="back">Back</button>
+        <button class="btn primary" type="button" data-seq="next">Next</button>
+        <button class="btn" type="button" data-seq="close">Close</button>
+      </div>
+    </div>
+    <noscript><p class="noscript">JavaScript is needed to show the map.</p></noscript>
+  </main>
+</div>
+
+<footer class="site-footer" id="footer">
+  <p>ClassAhead by KartaSoft. Demonstration on public records for this line, not a compliance determination for any operator. Pipe attributes are synthetic.</p>
+</footer>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="js/common.js"></script>
+<script src="js/window.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

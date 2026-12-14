@@ -1,0 +1,276 @@
+{
+ "title": "Class location demonstration on a public gas transmission line",
+ "line": "a 36-inch intrastate gas transmission line in Denton and Collin counties, from the Texas RRC public pipeline dataset",
+ "reach_note": "The reported reach runs 70.64 miles from the Tarrant/Denton county line to the last Collin/Grayson crossing and includes 6.69 miles along the Grayson County side of the Collin/Grayson county line.",
+ "disclaimer": "This is a demonstration of a class location method on public records for one line. It is not a compliance determination for any operator. We compute class locations from public building, parcel and pipeline records whose positions and dates carry errors. The pipe attributes behind the 192.609 study years, the 192.611 options and their deadlines are synthetic: the real attributes of the line are not public.",
+ "footer": "ClassAhead by KartaSoft. Demonstration on public records for this line, not a compliance determination for any operator. Pipe attributes are synthetic.",
+ "run_timestamp_utc": "2026-12-14T02:34:38+00:00",
+ "analysis_year": 2026,
+ "engine": "classloc 0.1.0",
+ "command": "classloc site --config configs/denton_collin.yaml --year 2026",
+ "regulatory_basis": "49 CFR 192.5, 192.609, 192.611 (eCFR as of 2026-11-04)",
+ "boundary_method": "perpendicular",
+ "satellite_basemap": "usgs",
+ "vintages": {
+  "rrc_tpms": "RRC TPMS public REST layer, features modified 2026-08-24, retrieved 2026-11-07",
+  "tiger": "US Census cartographic boundary file cb_2024_us_county_500k",
+  "usa_structures": "FEMA and ORNL USA Structures, imagery 2009 to 2023, production to 2024-08-16, retrieved 2026-11-07",
+  "overture": "Overture Maps buildings release 2026-10-21.0, retrieved 2026-11-07",
+  "parcel_synthetic": "squares for improved parcels without a footprint (C22), parcel data as below",
+  "denton_cad": "Denton CAD Parcels_Appraisal on appraisal year 2027, retrieved 2026-11-07",
+  "collin_cad": "Collin CAD parcels_with_appraisal_data_R5, certified 2026 and preliminary 2027, retrieved 2026-11-07",
+  "grayson_cad": "Grayson CAD appraisal export of 2026-10-14 (2026 supplement 12) and GraysonCAD_Cloud parcels, retrieved 2026-11-07",
+  "tarrant_cfw": "City of Fort Worth Parcels_Public_View of TAD data, tax year 2026, retrieved 2026-11-07",
+  "permits": "Denton County DEV_Permits to 2023-06-09 and City of Denton yearly permit reports 2022 to 2026, retrieved 2026-11-07"
+ },
+ "counts": {
+  "reach_length_mi": 70.644,
+  "class_miles": {
+   "class_1": 42.2513,
+   "class_2": 15.1145,
+   "class_3": 13.2778
+  },
+  "clustering": {
+   "clustering": "separate",
+   "cluster_min_units": 1,
+   "isolated": "own",
+   "cluster_merge_gap_ft": 0.0
+  },
+  "class_miles_by_treatment": {
+   "none": {
+    "class_1": 28.7028,
+    "class_2": 22.986,
+    "class_3": 18.955,
+    "class_4": 0.0
+   },
+   "combined": {
+    "class_1": 37.5048,
+    "class_2": 18.3906,
+    "class_3": 14.7483,
+    "class_4": 0.0
+   },
+   "separate": {
+    "class_1": 42.2513,
+    "class_2": 15.1145,
+    "class_3": 13.2778,
+    "class_4": 0.0
+   }
+  },
+  "settings_default": "separate-perp-own",
+  "class_miles_by_settings": {
+   "none": {
+    "class_1": 28.702773,
+    "class_2": 22.985963,
+    "class_3": 18.95499,
+    "class_4": 0.0
+   },
+   "combined-perp": {
+    "class_1": 37.504824,
+    "class_2": 18.390649,
+    "class_3": 14.748253,
+    "class_4": 0.0
+   },
+   "combined-arc": {
+    "class_1": 38.282196,
+    "class_2": 18.029384,
+    "class_3": 14.332146,
+    "class_4": 0.0
+   },
+   "separate-perp-own": {
+    "class_1": 42.251349,
+    "class_2": 15.114539,
+    "class_3": 13.277839,
+    "class_4": 0.0
+   },
+   "separate-perp-extend-2": {
+    "class_1": 40.173826,
+    "class_2": 16.633219,
+    "class_3": 13.83668,
+    "class_4": 0.0
+   },
+   "separate-perp-extend-3": {
+    "class_1": 40.156006,
+    "class_2": 16.633219,
+    "class_3": 13.854501,
+    "class_4": 0.0
+   },
+   "separate-perp-extend-5": {
+    "class_1": 39.865287,
+    "class_2": 16.746124,
+    "class_3": 14.032316,
+    "class_4": 0.0
+   },
+   "separate-perp-uncovered-2": {
+    "class_1": 44.652583,
+    "class_2": 13.250007,
+    "class_3": 12.741136,
+    "class_4": 0.0
+   },
+   "separate-perp-uncovered-3": {
+    "class_1": 45.290359,
+    "class_2": 13.250007,
+    "class_3": 12.10336,
+    "class_4": 0.0
+   },
+   "separate-perp-uncovered-5": {
+    "class_1": 46.877755,
+    "class_2": 12.005932,
+    "class_3": 11.760039,
+    "class_4": 0.0
+   },
+   "separate-arc-own": {
+    "class_1": 44.722798,
+    "class_2": 13.552949,
+    "class_3": 12.367979,
+    "class_4": 0.0
+   },
+   "separate-arc-extend-2": {
+    "class_1": 42.121755,
+    "class_2": 15.496804,
+    "class_3": 13.025167,
+    "class_4": 0.0
+   },
+   "separate-arc-extend-3": {
+    "class_1": 41.616318,
+    "class_2": 15.832999,
+    "class_3": 13.194409,
+    "class_4": 0.0
+   },
+   "separate-arc-extend-5": {
+    "class_1": 41.265381,
+    "class_2": 15.984206,
+    "class_3": 13.394139,
+    "class_4": 0.0
+   },
+   "separate-arc-uncovered-2": {
+    "class_1": 46.891807,
+    "class_2": 11.806533,
+    "class_3": 11.945386,
+    "class_4": 0.0
+   },
+   "separate-arc-uncovered-3": {
+    "class_1": 48.293916,
+    "class_2": 10.757006,
+    "class_3": 11.592804,
+    "class_4": 0.0
+   },
+   "separate-arc-uncovered-5": {
+    "class_1": 48.908028,
+    "class_2": 10.465013,
+    "class_3": 11.270685,
+    "class_4": 0.0
+   }
+  },
+  "clusters": {
+   "class_2": 38,
+   "class_3": 15,
+   "class_4": 0
+  },
+  "counted_structures_in_reach": 1408,
+  "counted_units_in_reach": 1418,
+  "changes_2006_2026": 80,
+  "near_threshold_stretches": 62,
+  "assembly_candidates_within_300_ft": 3,
+  "centerline_conflicts_in_reach": 6,
+  "predicted_lots": 1478,
+  "expected_buildings": {
+   "1": 363.8,
+   "2": 616.19,
+   "3": 792.67,
+   "5": 1032.83
+  },
+  "miles_p_increase_above_0_5": {
+   "1": 3.456,
+   "2": 6.133,
+   "3": 6.178,
+   "5": 6.216
+  },
+  "consequence_synthetic_pipe_miles_by_outcome": {
+   "synthetic": true,
+   "none": 50.570136,
+   "confirm": 10.145464,
+   "reduce": 9.928126,
+   "needing_action": 20.07359,
+   "total": 70.643726
+  }
+ },
+ "build_out": {
+  "calibration_lots": 5915,
+  "share_built_within_years": {
+   "1": 0.3032,
+   "2": 0.4956,
+   "3": 0.6091,
+   "5": 0.7503
+  },
+  "median_years_to_build": 3
+ },
+ "sources": [
+  {
+   "data": "Pipeline centerline",
+   "text": "Railroad Commission of Texas, Texas Pipeline Mapping System, public data retrieved 2026-11-07. The RRC states that these data are not an authoritative record. Positional accuracy reported by the operator: 51 to 300 ft."
+  },
+  {
+   "data": "County boundaries",
+   "text": "US Census Bureau, 2024 cartographic boundary files."
+  },
+  {
+   "data": "Building footprints",
+   "text": "USA Structures, Oak Ridge National Laboratory and FEMA."
+  },
+  {
+   "data": "Additional building footprints",
+   "text": "Overture Maps Foundation (release 2026-10-21.0), overturemaps.org, including data from (c) OpenStreetMap contributors, available under the Open Database License, Microsoft ML Buildings (ODbL) and Esri Community Maps contributors (CC BY 4.0)."
+  },
+  {
+   "data": "Parcels and year built",
+   "text": "Denton Central Appraisal District, Collin Central Appraisal District, Grayson Central Appraisal District, and Tarrant Appraisal District data through the City of Fort Worth parcel view."
+  },
+  {
+   "data": "Permits",
+   "text": "Denton County and City of Denton public permit records."
+  }
+ ],
+ "license_notice": "The structure layers (structures, secondary_buildings and assembly_candidates) contain building footprints derived from Overture Maps data that include OpenStreetMap and Microsoft ML Buildings data under the Open Database License 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). As derivative databases, these layers are made available under the ODbL 1.0. (c) OpenStreetMap contributors.",
+ "files": {
+  "centerline.json": 39436,
+  "centerline.geojson": 13943,
+  "corridor.geojson": 68329,
+  "analysis_corridor.geojson": 71704,
+  "window_counts.json": 528708,
+  "unit_class_by_year.json": 11066,
+  "counts_by_year.json": 493,
+  "settings/none.json": 130583,
+  "settings/combined-perp.json": 89084,
+  "settings/combined-arc.json": 88633,
+  "settings/separate-perp-own.json": 100123,
+  "settings/separate-perp-extend-2.json": 93691,
+  "settings/separate-perp-extend-3.json": 88237,
+  "settings/separate-perp-extend-5.json": 84917,
+  "settings/separate-perp-uncovered-2.json": 82155,
+  "settings/separate-perp-uncovered-3.json": 75875,
+  "settings/separate-perp-uncovered-5.json": 69946,
+  "settings/separate-arc-own.json": 113447,
+  "settings/separate-arc-extend-2.json": 103311,
+  "settings/separate-arc-extend-3.json": 94084,
+  "settings/separate-arc-extend-5.json": 88548,
+  "settings/separate-arc-uncovered-2.json": 92310,
+  "settings/separate-arc-uncovered-3.json": 83264,
+  "settings/separate-arc-uncovered-5.json": 74716,
+  "settings/index.json": 19706,
+  "near_threshold.geojson": 66414,
+  "structures.geojson": 2950155,
+  "secondary_buildings.geojson": 434014,
+  "assembly_candidates.geojson": 18687,
+  "parcels.geojson": 3221271,
+  "plats.geojson": 220434,
+  "permits.geojson": 262164,
+  "predicted_lots.geojson": 868081,
+  "predicted_segments_h1.geojson": 63272,
+  "predicted_segments_h2.geojson": 56821,
+  "predicted_segments_h3.geojson": 52315,
+  "predicted_segments_h5.geojson": 50351,
+  "consequence_synthetic.geojson": 136579,
+  "consequence_synthetic.json": 59007,
+  "site_config.json": 202
+ }
+}
